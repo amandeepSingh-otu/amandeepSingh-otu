@@ -1,0 +1,37 @@
+name: commit cat
+
+# Redraws the commit chart on my profile once a day and saves it on the "output" branch.
+on:
+  schedule:
+    - cron: "17 5 * * *"
+  push:
+    branches: [main]
+    paths: ["commit-cat/**", ".github/workflows/commit-cat.yml"]
+  workflow_dispatch: # adds a "Run workflow" button on the Actions tab
+
+permissions:
+  contents: write # needed to save the picture
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    env:
+      GITHUB_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: 21
+
+      - name: Draw the chart
+        run: java commit-cat/CommitCat.java "$GITHUB_REPOSITORY_OWNER" out
+
+      - name: Save it on the output branch
+        run: |
+          cd out
+          git init -q -b output
+          git add .
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "commit cat"
+          git push -qf "https://x-access-token:$GITHUB_TOKEN@github.com/$GITHUB_REPOSITORY.git" output

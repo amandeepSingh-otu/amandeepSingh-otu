@@ -1,86 +1,52 @@
-<p align="center">
-  <a href="https://amandeepsingh-otu.github.io/portfolio/">
-    <picture>
-      <source media="(max-width: 640px)" srcset="assets/banner-phone.svg">
-      <img src="assets/banner.svg" width="100%" alt="Hi, I'm Aman, a software engineer. Java, Spring Boot and full-stack apps. CS and math at Ontario Tech, graduating April 2027.">
-    </picture>
-  </a>
-</p>
+<div align="center">
+
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="images/header-dark.svg">
+    <img src="images/header-light.svg" width="100%" alt="Hi there, I'm Aman! Computer Science and Math at Ontario Tech University">
+  </picture>
+
+  <p>🎓&nbsp;<b>Grad:&nbsp;April&nbsp;2027</b> &nbsp;|&nbsp; 🌼&nbsp;<b>4.16/4.3&nbsp;cGPA</b> &nbsp;|&nbsp; 🌷&nbsp;<b>Software&nbsp;Dev&nbsp;&amp;&nbsp;Automation</b></p>
+  <p>✨ <b>Open to New Grad Roles (May 2027)</b> ✨</p>
+
+  <a href="https://www.linkedin.com/in/amandeep-singh-otu/"><img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" height="40" alt="LinkedIn" title="LinkedIn"></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="mailto:amandeep.singh.otu@gmail.com"><img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" height="40" alt="Email" title="Email"></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://amandeepsingh-otu.github.io/portfolio/"><img src="images/portfolio.svg" height="40" alt="Portfolio" title="Portfolio"></a>
+
+</div>
+
+## ⚡ Technical Skills
 
 <p align="center">
-  <a href="https://amandeepsingh-otu.github.io/portfolio/"><img src="assets/button-portfolio.svg" height="42" alt="Portfolio"></a>&nbsp;
-  <a href="https://www.linkedin.com/in/amandeep-singh-otu/"><img src="assets/button-linkedin.svg" height="42" alt="LinkedIn"></a>&nbsp;
-  <a href="mailto:amandeep.singh.otu@gmail.com"><img src="assets/button-email.svg" height="42" alt="Email"></a>
+  <img src="https://skillicons.dev/icons?i=java,spring,hibernate,py,fastapi,js,react,angular,vue,cpp,html,css,tailwind,postgres,docker,kubernetes,aws,git&perline=9" alt="Java, Spring Boot, Hibernate, Python, FastAPI, JavaScript, React, Angular, Vue.js, C++, HTML, CSS, Tailwind, PostgreSQL, Docker, Kubernetes, AWS, Git">
 </p>
+<p align="center">plus SQL, JUnit, Bulma, Power Platform and Power Automate</p>
 
-I'm a computer science student at Ontario Tech University with a minor in math and a 4.2/4.3 GPA. I've spent the last two years interning at Fidelity, and I love building scalable backends and full-stack apps. I graduate in April 2027 and I'm looking for **new grad software engineering roles starting May 2027**.
+## 💼 Experience
 
-<h3 align="center"><img src="assets/cat-sparkle.svg" width="34" align="absmiddle" alt=""> &nbsp;Newest project: SnapSort&nbsp; <img src="assets/cat-happy.svg" width="34" align="absmiddle" alt=""></h3>
+| When | What I did |
+| :--- | :--- |
+| Jan&nbsp;&#8288;–&#8288;&nbsp;Apr<br>2027 | 🌻 **Incoming Software Development Intern** @ Fidelity Investments (Investly)<br>React, Java and AWS |
+| Sep&nbsp;&#8288;–&#8288;&nbsp;Dec<br>2026 | 🌺 **Software Engineering Intern** @ Fidelity Clearing Canada<br>Features and fixes across 9 Spring Boot microservices and an Angular UI |
+| Jan&nbsp;&#8288;–&#8288;&nbsp;Aug<br>2026 | 💐 **AI Developer Intern** @ Fidelity Investments<br>Built a multi-agent system for 50+ weekly transcripts and stabilized a Docker/Kubernetes platform |
+| Jul&nbsp;&#8288;–&#8288;&nbsp;Dec<br>2025 | 🌷 **Automation Developer Intern** @ Fidelity Investments<br>Built 10+ Power Automate flows for 8 departments, saving 5,000+ hours a year |
+| Jan&nbsp;&#8288;–&#8288;&nbsp;Jun<br>2025 | 🪷 **Software Engineering Intern** @ Fidelity Investments<br>Moved legacy code to Java 17 and Spring Boot, and cut a five-minute download to under 20 seconds |
+| May&nbsp;&#8288;–&#8288;&nbsp;Aug<br>2024 | 🌸 **Undergraduate Student Researcher** @ Ontario Tech University<br>Wrote Python algorithms for new network centrality measures |
 
-<a href="https://github.com/amandeepSingh-otu/SnapSort"><img src="assets/projects/snapsort.svg" width="100%" alt="SnapSort's review screen: a receipt photo next to its items, each one matched to a spending category with a score"></a>
+## 🚀 Projects
 
-Take a photo of a receipt and SnapSort reads it, then files every item under spending categories you define yourself. Weak matches get flagged for you to check, and each fix is saved as an example so it gets that item right next time.
+| Project | What it does |
+| :--- | :--- |
+| 🧾 **[SnapSort](https://github.com/amandeepSingh-otu/SnapSort)** (new) | Take a photo of a receipt and it sorts every item into spending categories you define. Built with a partner.<br>![Java](https://img.shields.io/badge/-Java-007396?style=flat&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/-Spring_Boot-6DB33F?style=flat&logo=spring-boot&logoColor=white) ![React](https://img.shields.io/badge/-React-61DAFB?style=flat&logo=react&logoColor=black) ![Kafka](https://img.shields.io/badge/-Kafka-231F20?style=flat&logo=apachekafka&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white) |
+| 🎲 **[Snake & Ladder](https://github.com/amandeepSingh-otu/TeamLink-game-chat)** | Multiplayer board game with live chat. Play a friend or the computer.<br>![Java](https://img.shields.io/badge/-Java-007396?style=flat&logo=openjdk&logoColor=white) ![WebSockets](https://img.shields.io/badge/-WebSockets-6c5ce7?style=flat) ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) |
+| 💡 **[LeetCode Assistant](https://github.com/amandeepSingh-otu/LeetCodeAssitant)** | Chrome extension that gives you hints and complexity analysis before the answer.<br>![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat&logo=fastapi&logoColor=white) ![Gemini API](https://img.shields.io/badge/-Gemini_API-8E75B2?style=flat&logo=googlegemini&logoColor=white) |
+| 📍 **[UniGather](https://github.com/amandeepSingh-otu/uni_gather)** | Campus events app with search by distance and price.<br>![Flutter](https://img.shields.io/badge/-Flutter-02569B?style=flat&logo=flutter&logoColor=white) ![Firebase](https://img.shields.io/badge/-Firebase-DD2C00?style=flat&logo=firebase&logoColor=white) |
+| 🎮 **[RL Game Agent](https://github.com/ontariotech-topics-f25/RLagentsUsingSB)** | Reinforcement learning agents trained to play Super Mario Bros and Breakout.<br>![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white) ![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white) |
 
-**Java 21 and Spring Boot** run the backend, with a **React** frontend. Reading a receipt takes a few minutes, so uploads go through a **Kafka** queue to a Python worker, and **PostgreSQL with pgvector** matches items to categories. Built with a partner for our machine learning course.
+## 🐍 My commits this year
 
-**[See the code](https://github.com/amandeepSingh-otu/SnapSort)**
-
-<h3 align="center"><img src="assets/cat-curious.svg" width="34" align="absmiddle" alt=""> &nbsp;More projects&nbsp; <img src="assets/cat-happy.svg" width="34" align="absmiddle" alt=""></h3>
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/amandeepSingh-otu/TeamLink-game-chat"><img src="assets/projects/snake-and-ladder.webp" width="100%" alt="Snake and ladder board with a chat panel beside it"></a>
-      <b><a href="https://github.com/amandeepSingh-otu/TeamLink-game-chat">Multiplayer Snake &amp; Ladder</a></b><br>
-      Play and chat in real time over WebSockets, in two-player rooms or against the computer.<br>
-      <sub>Java · WebSockets · JavaScript</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/amandeepSingh-otu/LeetCodeAssitant"><img src="assets/projects/leetcode-assistant.webp" width="100%" alt="LeetCode Assistant's side panel giving a hint next to Java code"></a>
-      <b><a href="https://github.com/amandeepSingh-otu/LeetCodeAssitant">LeetCode Assistant</a></b><br>
-      A Chrome extension that coaches you with hints, edge cases and complexity analysis before giving anything away.<br>
-      <sub>Python · FastAPI · Gemini API · RAG</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/amandeepSingh-otu/uni_gather"><img src="assets/projects/unigather.webp" width="100%" alt="Two UniGather screens listing campus events with distance and price filters"></a>
-      <b><a href="https://github.com/amandeepSingh-otu/uni_gather">UniGather</a></b><br>
-      A campus events app: search by distance and price, sign up, and get notified when something changes.<br>
-      <sub>Flutter · Firebase · Dart</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/ontariotech-topics-f25/RLagentsUsingSB"><img src="assets/projects/rl-game-agent.webp" width="100%" alt="A trained agent jumping between blocks in Super Mario Bros"></a>
-      <b><a href="https://github.com/ontariotech-topics-f25/RLagentsUsingSB">RL Game Agent</a></b><br>
-      Reinforcement learning agents trained on Super Mario Bros and Breakout, comparing DQN with PPO.<br>
-      <sub>Python · PyTorch · Stable-Baselines3</sub>
-    </td>
-  </tr>
-</table>
-
-<h3 align="center"><img src="assets/cat-curious.svg" width="34" align="absmiddle" alt=""> &nbsp;My journey&nbsp; <img src="assets/cat-happy.svg" width="34" align="absmiddle" alt=""></h3>
-
-<img src="assets/cat-curious.svg" width="42" align="left" alt=""> **Incoming Software Development Intern**, Fidelity Investments (Investly)<br><sub>Jan 2027 to Apr 2027 · React, Java and AWS</sub>
-
-<img src="assets/cat-happy.svg" width="42" align="left" alt=""> **Software Engineering Intern**, Fidelity Clearing Canada<br><sub>Sep 2026 to Dec 2026 · features and fixes across 9 Spring Boot microservices and an Angular UI</sub>
-
-<img src="assets/cat-sparkle.svg" width="42" align="left" alt=""> **AI Developer Intern**, Fidelity Investments<br><sub>Jan 2026 to Aug 2026 · built a multi-agent system for 50+ weekly transcripts and stabilized a Docker and Kubernetes platform</sub>
-
-<img src="assets/cat-curious.svg" width="42" align="left" alt=""> **Automation Developer Intern**, Fidelity Investments<br><sub>Jul 2025 to Dec 2025 · 10+ Power Automate flows for 8 departments, saving 5,000+ hours a year</sub>
-
-<img src="assets/cat-happy.svg" width="42" align="left" alt=""> **Software Engineering Intern**, Fidelity Investments<br><sub>Jan 2025 to Jun 2025 · moved legacy code to Java 17 and Spring Boot, and cut a five-minute download to under 20 seconds</sub>
-
-<img src="assets/cat-sparkle.svg" width="42" align="left" alt=""> **Undergraduate Student Researcher**, Ontario Tech University<br><sub>May 2024 to Aug 2024 · Python algorithms for new network centrality measures</sub>
-
-<h3 align="center"><img src="assets/cat-curious.svg" width="34" align="absmiddle" alt=""> &nbsp;What I work with&nbsp; <img src="assets/cat-happy.svg" width="34" align="absmiddle" alt=""></h3>
-
-<p align="center">
-  <img src="assets/skills/java.svg" alt="Java"> <img src="assets/skills/python.svg" alt="Python"> <img src="assets/skills/javascript.svg" alt="JavaScript"> <img src="assets/skills/sql.svg" alt="SQL"><br>
-  <img src="assets/skills/spring-boot.svg" alt="Spring Boot"> <img src="assets/skills/hibernate.svg" alt="Hibernate"> <img src="assets/skills/fastapi.svg" alt="FastAPI"> <img src="assets/skills/postgresql.svg" alt="PostgreSQL"><br>
-  <img src="assets/skills/react.svg" alt="React"> <img src="assets/skills/angular.svg" alt="Angular"> <img src="assets/skills/html-css.svg" alt="HTML and CSS"><br>
-  <img src="assets/skills/docker.svg" alt="Docker"> <img src="assets/skills/kubernetes.svg" alt="Kubernetes"> <img src="assets/skills/aws.svg" alt="AWS"> <img src="assets/skills/git.svg" alt="Git"> <img src="assets/skills/power-platform.svg" alt="Power Platform">
-</p>
-
-<br>
-
-<img src="assets/footer.svg" width="100%" alt="made with cherry blossoms and coffee by Aman">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/amandeepSingh-otu/amandeepSingh-otu/output/snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/amandeepSingh-otu/amandeepSingh-otu/output/snake-light.svg" width="100%" alt="A snake eating the squares of my GitHub contribution chart">
+</picture>
