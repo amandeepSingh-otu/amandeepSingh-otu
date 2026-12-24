@@ -44,9 +44,4 @@
 | 📍 **[UniGather](https://github.com/amandeepSingh-otu/uni_gather)** | Campus events app with search by distance and price.<br>![Flutter](https://img.shields.io/badge/-Flutter-02569B?style=flat&logo=flutter&logoColor=white) ![Firebase](https://img.shields.io/badge/-Firebase-DD2C00?style=flat&logo=firebase&logoColor=white) |
 | 🎮 **[RL Game Agent](https://github.com/ontariotech-topics-f25/RLagentsUsingSB)** | Reinforcement learning agents trained to play Super Mario Bros and Breakout.<br>![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white) ![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white) |
 
-## 🐍 My commits this year
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/amandeepSingh-otu/amandeepSingh-otu/output/snake-dark.svg">
-  <img src="https://raw.githubusercontent.com/amandeepSingh-otu/amandeepSingh-otu/output/snake-light.svg" width="100%" alt="A snake eating the squares of my GitHub contribution chart">
-</picture>
